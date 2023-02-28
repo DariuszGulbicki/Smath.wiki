@@ -117,7 +117,7 @@ let result = matrix1.squareRoot()
 let result = %matrix1
 ```
 
-> #### Note
+> #### Scalars
 > Each of these operations **(without square root)** can also be used with scalars. For example, you can do `matrix1 + 5` to add 5 to each element of the matrix.
 > Scalar operations are like matrix operations, but they are easier to use.
 > Matrix(rows: 2, columns: 2, elements: [1, 2, 3, 4]) + 5 is the same as Matrix(rows: 2, columns: 2, elements: [1, 2, 3, 4]) + Matrix(rows: 2, columns: 2, elements: [5, 5, 5, 5])
